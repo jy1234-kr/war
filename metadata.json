@@ -1,0 +1,6 @@
+{
+  "name": "Faction War Game",
+  "description": "A 2D online multiplayer faction war game built with Phaser and TypeScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

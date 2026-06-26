@@ -1,0 +1,35 @@
+{
+  "players": {},
+  "factions": {
+    "red": {
+      "id": "red",
+      "score": 0,
+      "wood": 1175,
+      "stone": 605,
+      "gold": 270
+    },
+    "blue": {
+      "id": "blue",
+      "score": 0,
+      "wood": 1175,
+      "stone": 605,
+      "gold": 270
+    },
+    "green": {
+      "id": "green",
+      "score": 0,
+      "wood": 1175,
+      "stone": 605,
+      "gold": 270
+    },
+    "yellow": {
+      "id": "yellow",
+      "score": 0,
+      "wood": 1175,
+      "stone": 605,
+      "gold": 270
+    }
+  },
+  "tiles": {},
+  "buildings": {}
+}
